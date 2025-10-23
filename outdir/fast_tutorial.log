@@ -1,0 +1,972 @@
+02:38 DEBUG   : Overwriting meta data key rng with value Generator(PCG64). Old value was Generator(PCG64)
+02:38 DEBUG   : Setting meta data key seed with value 88170235
+02:41 DEBUG   : Overwriting meta data key rng with value Generator(PCG64). Old value was Generator(PCG64)
+02:41 DEBUG   : Setting meta data key seed with value 88170235
+02:43 DEBUG   : Overwriting meta data key rng with value Generator(PCG64). Old value was Generator(PCG64)
+02:43 DEBUG   : Setting meta data key seed with value 88170235
+02:43 INFO    : Waveform generator initiated with
+  frequency_domain_source_model: gwmat.bilby_custom_FD_source_models.microlensing_source.point_lens_microlensing_binary_black_hole
+  time_domain_source_model: None
+  parameter_conversion: bilby.gw.conversion.convert_to_lal_binary_black_hole_parameters
+02:43 DEBUG   : PSD file set to None
+02:43 DEBUG   : PSD file aLIGO_O4_high_asd.txt exists in default dir.
+02:43 DEBUG   : Assuming L shape for name
+02:43 DEBUG   : Setting data using noise realization from providedpower_spectal_density
+02:44 DEBUG   : Overwriting meta data key rng with value Generator(PCG64). Old value was Generator(PCG64)
+02:44 DEBUG   : Setting meta data key seed with value 88170235
+02:44 DEBUG   : Overwriting meta data key rng with value Generator(PCG64). Old value was Generator(PCG64)
+02:44 DEBUG   : Setting meta data key seed with value 88170235
+02:44 INFO    : Waveform generator initiated with
+  frequency_domain_source_model: gwmat.bilby_custom_FD_source_models.microlensing_source.point_lens_microlensing_binary_black_hole_analytic
+  time_domain_source_model: None
+  parameter_conversion: bilby.gw.conversion.convert_to_lal_binary_black_hole_parameters
+02:44 DEBUG   : PSD file set to None
+02:44 DEBUG   : PSD file aLIGO_O4_high_asd.txt exists in default dir.
+02:44 DEBUG   : Assuming L shape for name
+02:44 DEBUG   : Setting data using noise realization from providedpower_spectal_density
+02:44 DEBUG   : Assuming reference_frequency = 50.0
+02:44 DEBUG   : Assuming waveform_approximant = IMRPhenomPv2
+02:44 DEBUG   : Assuming minimum_frequency = 20.0
+02:44 DEBUG   : Setting meta data key cosmology with value FlatLambdaCDM(name="Planck15", H0=67.74 km / (Mpc s), Om0=0.3075, Tcmb0=2.7255 K, Neff=3.046, m_nu=[0.   0.   0.06] eV, Ob0=0.0486)
+02:44 INFO    : Injected signal in H1:
+02:44 INFO    :   optimal SNR = 26.54
+02:44 INFO    :   matched filter SNR = 26.28+0.26j
+02:44 INFO    :   mass_1 = 36.0
+02:44 INFO    :   mass_2 = 29.0
+02:44 INFO    :   a_1 = 0.4
+02:44 INFO    :   a_2 = 0.3
+02:44 INFO    :   tilt_1 = 0.5
+02:44 INFO    :   tilt_2 = 1.0
+02:44 INFO    :   phi_12 = 1.7
+02:44 INFO    :   phi_jl = 0.3
+02:44 INFO    :   luminosity_distance = 2000.0
+02:44 INFO    :   theta_jn = 0.4
+02:44 INFO    :   psi = 2.659
+02:44 INFO    :   phase = 1.3
+02:44 INFO    :   geocent_time = 1126259642.413
+02:44 INFO    :   ra = 1.375
+02:44 INFO    :   dec = -1.2108
+02:44 INFO    :   Log_Mlz = 4.7
+02:44 INFO    :   yl = 0.2
+02:44 INFO    : No prior given, using default BBH priors in /home/qubit/miniconda3/envs/nn_1/lib/python3.11/site-packages/bilby/gw/prior_files/precessing_spins_bbh.prior.
+02:44 DEBUG   : Supplied PDF for luminosity_distance is not normalised, normalising.
+02:44 DEBUG   : Supplied PDF for luminosity_distance is not normalised, normalising.
+02:44 DEBUG   : Supplied PDF for luminosity_distance is not normalised, normalising.
+02:44 DEBUG   : dec converted to delta function prior.
+02:44 DEBUG   : ra converted to delta function prior.
+02:44 DEBUG   : psi converted to delta function prior.
+02:44 DEBUG   : phase converted to delta function prior.
+02:44 DEBUG   : a_1 converted to delta function prior.
+02:44 DEBUG   : a_2 converted to delta function prior.
+02:44 DEBUG   : tilt_1 converted to delta function prior.
+02:44 DEBUG   : tilt_2 converted to delta function prior.
+02:44 DEBUG   : phi_12 converted to delta function prior.
+02:44 DEBUG   : phi_jl converted to delta function prior.
+02:44 DEBUG   : geocent_time converted to delta function prior.
+02:44 DEBUG   : Assuming reference_frequency = 50.0
+02:44 DEBUG   : Assuming waveform_approximant = IMRPhenomPv2
+02:44 DEBUG   : Assuming minimum_frequency = 20.0
+02:44 DEBUG   : The waveform_generator start_time is not equal to that of the provided interferometers. Overwriting the waveform_generator.
+02:44 DEBUG   : Time jittering requested with non-time-marginalised likelihood, ignoring.
+02:44 INFO    : Running for label 'fast_tutorial', output will be saved to 'outdir'
+02:44 DEBUG   : mass_1 already in prior
+02:44 DEBUG   : mass_2 already in prior
+02:44 DEBUG   : mass_ratio already in prior
+02:44 DEBUG   : chirp_mass already in prior
+02:44 DEBUG   : luminosity_distance already in prior
+02:44 DEBUG   : dec already in prior
+02:44 DEBUG   : ra already in prior
+02:44 DEBUG   : theta_jn already in prior
+02:44 DEBUG   : psi already in prior
+02:44 DEBUG   : phase already in prior
+02:44 DEBUG   : a_1 already in prior
+02:44 DEBUG   : a_2 already in prior
+02:44 DEBUG   : tilt_1 already in prior
+02:44 DEBUG   : tilt_2 already in prior
+02:44 DEBUG   : phi_12 already in prior
+02:44 DEBUG   : phi_jl already in prior
+02:44 DEBUG   : geocent_time already in prior
+02:44 INFO    : Using lal version 7.6.0
+02:44 INFO    : Using lal git version Branch: None;Tag: lal-v7.6.0;Id: 43d3b7d8137d11b0dd40905636c9f1628d5cbde2;;Builder: Adam Mercer <adam.mercer@ligo.org>;Repository status: CLEAN: All modifications committed
+02:44 INFO    : Using lalsimulation version 6.0.0
+02:44 INFO    : Using lalsimulation git version Branch: None;Tag: lalsimulation-v6.0.0;Id: 5fd08c4d441c0684ae5ab3bffaad442240e30461;;Builder: Adam Mercer <adam.mercer@ligo.org>;Repository status: CLEAN: All modifications committed
+02:44 INFO    : Analysis priors:
+02:44 INFO    : mass_ratio=bilby.gw.prior.UniformInComponentsMassRatio(minimum=0.125, maximum=1, name='mass_ratio', latex_label='$q$', unit=None, boundary=None, equal_mass=False)
+02:44 INFO    : chirp_mass=bilby.gw.prior.UniformInComponentsChirpMass(minimum=25, maximum=100, name='chirp_mass', latex_label='$\\mathcal{M}$', unit=None, boundary=None)
+02:44 INFO    : luminosity_distance=bilby.gw.prior.UniformSourceFrame(minimum=100.0, maximum=5000.0, cosmology='Planck15', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)
+02:44 INFO    : theta_jn=Sine(minimum=0, maximum=3.141592653589793, name='theta_jn', latex_label='$\\theta_{JN}$', unit=None, boundary=None)
+02:44 INFO    : mass_1=Constraint(minimum=5, maximum=100, name='mass_1', latex_label='$m_1$', unit=None)
+02:44 INFO    : mass_2=Constraint(minimum=5, maximum=100, name='mass_2', latex_label='$m_2$', unit=None)
+02:44 INFO    : dec=-1.2108
+02:44 INFO    : ra=1.375
+02:44 INFO    : psi=2.659
+02:44 INFO    : phase=1.3
+02:44 INFO    : a_1=0.4
+02:44 INFO    : a_2=0.3
+02:44 INFO    : tilt_1=0.5
+02:44 INFO    : tilt_2=1.0
+02:44 INFO    : phi_12=1.7
+02:44 INFO    : phi_jl=0.3
+02:44 INFO    : geocent_time=1126259642.413
+02:44 INFO    : Analysis likelihood class: <class 'bilby.gw.likelihood.base.GravitationalWaveTransient'>
+02:44 INFO    : Analysis likelihood noise evidence: -16557.953983456406
+02:46 DEBUG   : Overwriting meta data key rng with value Generator(PCG64). Old value was Generator(PCG64)
+02:46 DEBUG   : Setting meta data key seed with value 88170235
+02:46 INFO    : Waveform generator initiated with
+  frequency_domain_source_model: gwmat.bilby_custom_FD_source_models.microlensing_source.point_lens_microlensing_binary_black_hole_analytic
+  time_domain_source_model: None
+  parameter_conversion: bilby.gw.conversion.convert_to_lal_binary_black_hole_parameters
+02:46 DEBUG   : PSD file set to None
+02:46 DEBUG   : PSD file aLIGO_O4_high_asd.txt exists in default dir.
+02:46 DEBUG   : Assuming L shape for name
+02:46 DEBUG   : Setting data using noise realization from providedpower_spectal_density
+02:46 DEBUG   : Assuming reference_frequency = 50.0
+02:46 DEBUG   : Assuming waveform_approximant = IMRPhenomPv2
+02:46 DEBUG   : Assuming minimum_frequency = 20.0
+02:46 DEBUG   : Setting meta data key cosmology with value FlatLambdaCDM(name="Planck15", H0=67.74 km / (Mpc s), Om0=0.3075, Tcmb0=2.7255 K, Neff=3.046, m_nu=[0.   0.   0.06] eV, Ob0=0.0486)
+02:46 INFO    : Injected signal in H1:
+02:46 INFO    :   optimal SNR = 26.54
+02:46 INFO    :   matched filter SNR = 26.28+0.26j
+02:46 INFO    :   mass_1 = 36.0
+02:46 INFO    :   mass_2 = 29.0
+02:46 INFO    :   a_1 = 0.4
+02:46 INFO    :   a_2 = 0.3
+02:46 INFO    :   tilt_1 = 0.5
+02:46 INFO    :   tilt_2 = 1.0
+02:46 INFO    :   phi_12 = 1.7
+02:46 INFO    :   phi_jl = 0.3
+02:46 INFO    :   luminosity_distance = 2000.0
+02:46 INFO    :   theta_jn = 0.4
+02:46 INFO    :   psi = 2.659
+02:46 INFO    :   phase = 1.3
+02:46 INFO    :   geocent_time = 1126259642.413
+02:46 INFO    :   ra = 1.375
+02:46 INFO    :   dec = -1.2108
+02:46 INFO    :   Log_Mlz = 4.7
+02:46 INFO    :   yl = 0.2
+02:46 INFO    : No prior given, using default BBH priors in /home/qubit/miniconda3/envs/nn_1/lib/python3.11/site-packages/bilby/gw/prior_files/precessing_spins_bbh.prior.
+02:46 DEBUG   : Supplied PDF for luminosity_distance is not normalised, normalising.
+02:46 DEBUG   : Supplied PDF for luminosity_distance is not normalised, normalising.
+02:46 DEBUG   : Supplied PDF for luminosity_distance is not normalised, normalising.
+02:46 DEBUG   : dec converted to delta function prior.
+02:46 DEBUG   : ra converted to delta function prior.
+02:46 DEBUG   : psi converted to delta function prior.
+02:46 DEBUG   : phase converted to delta function prior.
+02:46 DEBUG   : a_1 converted to delta function prior.
+02:46 DEBUG   : a_2 converted to delta function prior.
+02:46 DEBUG   : tilt_1 converted to delta function prior.
+02:46 DEBUG   : tilt_2 converted to delta function prior.
+02:46 DEBUG   : phi_12 converted to delta function prior.
+02:46 DEBUG   : phi_jl converted to delta function prior.
+02:46 DEBUG   : geocent_time converted to delta function prior.
+02:46 DEBUG   : Assuming reference_frequency = 50.0
+02:46 DEBUG   : Assuming waveform_approximant = IMRPhenomPv2
+02:46 DEBUG   : Assuming minimum_frequency = 20.0
+02:46 DEBUG   : The waveform_generator start_time is not equal to that of the provided interferometers. Overwriting the waveform_generator.
+02:46 DEBUG   : Time jittering requested with non-time-marginalised likelihood, ignoring.
+02:46 INFO    : Running for label 'fast_tutorial', output will be saved to 'outdir'
+02:46 DEBUG   : mass_1 already in prior
+02:46 DEBUG   : mass_2 already in prior
+02:46 DEBUG   : mass_ratio already in prior
+02:46 DEBUG   : chirp_mass already in prior
+02:46 DEBUG   : luminosity_distance already in prior
+02:46 DEBUG   : dec already in prior
+02:46 DEBUG   : ra already in prior
+02:46 DEBUG   : theta_jn already in prior
+02:46 DEBUG   : psi already in prior
+02:46 DEBUG   : phase already in prior
+02:46 DEBUG   : a_1 already in prior
+02:46 DEBUG   : a_2 already in prior
+02:46 DEBUG   : tilt_1 already in prior
+02:46 DEBUG   : tilt_2 already in prior
+02:46 DEBUG   : phi_12 already in prior
+02:46 DEBUG   : phi_jl already in prior
+02:46 DEBUG   : Log_Mlz already in prior
+02:46 DEBUG   : yl already in prior
+02:46 DEBUG   : geocent_time already in prior
+02:46 INFO    : Using lal version 7.6.0
+02:46 INFO    : Using lal git version Branch: None;Tag: lal-v7.6.0;Id: 43d3b7d8137d11b0dd40905636c9f1628d5cbde2;;Builder: Adam Mercer <adam.mercer@ligo.org>;Repository status: CLEAN: All modifications committed
+02:46 INFO    : Using lalsimulation version 6.0.0
+02:46 INFO    : Using lalsimulation git version Branch: None;Tag: lalsimulation-v6.0.0;Id: 5fd08c4d441c0684ae5ab3bffaad442240e30461;;Builder: Adam Mercer <adam.mercer@ligo.org>;Repository status: CLEAN: All modifications committed
+02:46 INFO    : Analysis priors:
+02:46 INFO    : mass_ratio=bilby.gw.prior.UniformInComponentsMassRatio(minimum=0.125, maximum=1, name='mass_ratio', latex_label='$q$', unit=None, boundary=None, equal_mass=False)
+02:46 INFO    : chirp_mass=bilby.gw.prior.UniformInComponentsChirpMass(minimum=25, maximum=100, name='chirp_mass', latex_label='$\\mathcal{M}$', unit=None, boundary=None)
+02:46 INFO    : luminosity_distance=bilby.gw.prior.UniformSourceFrame(minimum=100.0, maximum=5000.0, cosmology='Planck15', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)
+02:46 INFO    : theta_jn=Sine(minimum=0, maximum=3.141592653589793, name='theta_jn', latex_label='$\\theta_{JN}$', unit=None, boundary=None)
+02:46 INFO    : Log_Mlz=Uniform(minimum=2, maximum=5, name=None, latex_label=None, unit=None, boundary=None)
+02:46 INFO    : yl=PowerLaw(alpha=1, minimum=0.01, maximum=1.0, name=None, latex_label=None, unit=None, boundary=None)
+02:46 INFO    : mass_1=Constraint(minimum=5, maximum=100, name='mass_1', latex_label='$m_1$', unit=None)
+02:46 INFO    : mass_2=Constraint(minimum=5, maximum=100, name='mass_2', latex_label='$m_2$', unit=None)
+02:46 INFO    : dec=-1.2108
+02:46 INFO    : ra=1.375
+02:46 INFO    : psi=2.659
+02:46 INFO    : phase=1.3
+02:46 INFO    : a_1=0.4
+02:46 INFO    : a_2=0.3
+02:46 INFO    : tilt_1=0.5
+02:46 INFO    : tilt_2=1.0
+02:46 INFO    : phi_12=1.7
+02:46 INFO    : phi_jl=0.3
+02:46 INFO    : geocent_time=1126259642.413
+02:46 INFO    : Analysis likelihood class: <class 'bilby.gw.likelihood.base.GravitationalWaveTransient'>
+02:46 INFO    : Analysis likelihood noise evidence: -16557.953983456406
+02:46 INFO    : Single likelihood evaluation took 5.368e-02 s
+02:46 DEBUG   : use_ratio not spec. but gives valid answer, setting True
+02:46 DEBUG   : Checking cached data
+02:46 INFO    : Using sampler Dynesty with kwargs {'nlive': 1000, 'bound': 'live', 'sample': 'act-walk', 'periodic': None, 'reflective': None, 'update_interval': 600, 'first_update': None, 'npdim': None, 'rstate': None, 'queue_size': 1, 'pool': None, 'use_pool': None, 'live_points': None, 'logl_args': None, 'logl_kwargs': None, 'ptform_args': None, 'ptform_kwargs': None, 'gradient': None, 'grad_args': None, 'grad_kwargs': None, 'compute_jac': False, 'enlarge': None, 'bootstrap': None, 'walks': 100, 'facc': 0.2, 'slices': None, 'fmove': 0.9, 'max_move': 100, 'update_func': None, 'ncdim': None, 'blob': False, 'save_history': False, 'history_filename': None, 'maxiter': None, 'maxcall': None, 'dlogz': 0.1, 'logl_max': inf, 'n_effective': None, 'add_live': True, 'print_progress': True, 'print_func': <bound method Dynesty._print_func of <bilby.core.sampler.dynesty.Dynesty object at 0x7f7fd77ae190>>, 'save_bounds': False, 'checkpoint_file': None, 'checkpoint_every': 60, 'resume': False, 'seed': None}
+02:46 INFO    : Global meta data was removed from the result object for compatibility. Use the `BILBY_INCLUDE_GLOBAL_METADATA` environment variable to include it. This behaviour will be removed in a future release. For more details see: https://bilby-dev.github.io/bilby/faq.html#global-meta-data
+02:46 INFO    : Checkpoint every check_point_delta_t = 600s
+02:46 INFO    : Using dynesty version 2.1.5
+02:46 INFO    : Using the bilby-implemented act-walk sampling tracking the autocorrelation function and thinning by 2 with maximum length 10000
+02:46 INFO    : Resume file outdir/fast_tutorial_resume.pickle does not exist.
+02:46 INFO    : Generating initial points from the prior
+02:47 DEBUG   : Running sampler with checkpointing
+02:50 DEBUG   : it: 664, accept: 51, reject: 0, fail: 613, act: 85.00, nact: 7.81 
+02:50 DEBUG   : it: 2457, accept: 202, reject: 0, fail: 2255, act: 102.91, nact: 23.87 
+02:50 DEBUG   : it: 3801, accept: 321, reject: 0, fail: 3480, act: 85.92, nact: 44.24 
+02:50 DEBUG   : it: 4048, accept: 341, reject: 0, fail: 3707, act: 88.95, nact: 45.51 
+02:50 DEBUG   : it: 4247, accept: 353, reject: 0, fail: 3894, act: 97.29, nact: 43.65 
+02:50 DEBUG   : it: 4555, accept: 378, reject: 0, fail: 4177, act: 97.10, nact: 46.91 
+02:50 DEBUG   : it: 4704, accept: 396, reject: 0, fail: 4308, act: 97.31, nact: 48.34 
+02:50 DEBUG   : it: 4784, accept: 402, reject: 0, fail: 4382, act: 95.94, nact: 49.86 
+02:50 DEBUG   : act: 95.76, max failures: 85, thin: 192, iteration: 4798, n_found: 24
+02:50 DEBUG   : Finished building cache with length 24 after 4798 iterations with 1070 likelihood calls and ACT=95.76
+02:50 DEBUG   : Not rebuilding cache, remaining size 24
+02:50 DEBUG   : Not rebuilding cache, remaining size 23
+02:50 DEBUG   : Not rebuilding cache, remaining size 23
+02:50 DEBUG   : Not rebuilding cache, remaining size 23
+02:50 DEBUG   : Not rebuilding cache, remaining size 22
+02:50 DEBUG   : Not rebuilding cache, remaining size 22
+02:50 DEBUG   : Not rebuilding cache, remaining size 22
+02:50 DEBUG   : Not rebuilding cache, remaining size 21
+02:50 DEBUG   : Not rebuilding cache, remaining size 21
+02:50 DEBUG   : Not rebuilding cache, remaining size 21
+02:50 DEBUG   : Not rebuilding cache, remaining size 20
+02:50 DEBUG   : Not rebuilding cache, remaining size 20
+02:50 DEBUG   : Not rebuilding cache, remaining size 20
+02:50 DEBUG   : Not rebuilding cache, remaining size 19
+02:50 DEBUG   : Not rebuilding cache, remaining size 19
+02:50 DEBUG   : Not rebuilding cache, remaining size 19
+02:50 DEBUG   : Not rebuilding cache, remaining size 18
+02:50 DEBUG   : Not rebuilding cache, remaining size 18
+02:50 DEBUG   : Not rebuilding cache, remaining size 18
+02:50 DEBUG   : Not rebuilding cache, remaining size 17
+02:50 DEBUG   : Not rebuilding cache, remaining size 17
+02:50 DEBUG   : Not rebuilding cache, remaining size 17
+02:50 DEBUG   : Not rebuilding cache, remaining size 16
+02:50 DEBUG   : Not rebuilding cache, remaining size 16
+02:50 DEBUG   : Not rebuilding cache, remaining size 16
+02:50 DEBUG   : Not rebuilding cache, remaining size 15
+02:50 DEBUG   : Not rebuilding cache, remaining size 15
+02:50 DEBUG   : Not rebuilding cache, remaining size 15
+02:50 DEBUG   : Not rebuilding cache, remaining size 14
+02:50 DEBUG   : Not rebuilding cache, remaining size 14
+02:50 DEBUG   : Not rebuilding cache, remaining size 14
+02:50 DEBUG   : Not rebuilding cache, remaining size 13
+02:50 DEBUG   : Not rebuilding cache, remaining size 13
+02:50 DEBUG   : Not rebuilding cache, remaining size 13
+02:50 DEBUG   : Not rebuilding cache, remaining size 12
+02:50 DEBUG   : Not rebuilding cache, remaining size 12
+02:50 DEBUG   : Not rebuilding cache, remaining size 12
+02:50 DEBUG   : Not rebuilding cache, remaining size 11
+02:50 DEBUG   : Not rebuilding cache, remaining size 11
+02:50 DEBUG   : Not rebuilding cache, remaining size 11
+02:50 DEBUG   : Not rebuilding cache, remaining size 10
+02:50 DEBUG   : Not rebuilding cache, remaining size 10
+02:50 DEBUG   : Not rebuilding cache, remaining size 10
+02:50 DEBUG   : Not rebuilding cache, remaining size 9
+02:50 DEBUG   : Not rebuilding cache, remaining size 9
+02:50 DEBUG   : Not rebuilding cache, remaining size 9
+02:50 DEBUG   : Not rebuilding cache, remaining size 8
+02:50 DEBUG   : Not rebuilding cache, remaining size 8
+02:50 DEBUG   : Not rebuilding cache, remaining size 8
+02:50 DEBUG   : Not rebuilding cache, remaining size 7
+02:50 DEBUG   : Not rebuilding cache, remaining size 7
+02:50 DEBUG   : Not rebuilding cache, remaining size 7
+02:50 DEBUG   : Not rebuilding cache, remaining size 6
+02:50 DEBUG   : Not rebuilding cache, remaining size 6
+02:50 DEBUG   : Not rebuilding cache, remaining size 6
+02:50 DEBUG   : Not rebuilding cache, remaining size 5
+02:50 DEBUG   : Not rebuilding cache, remaining size 5
+02:50 DEBUG   : Not rebuilding cache, remaining size 5
+02:50 DEBUG   : Not rebuilding cache, remaining size 4
+02:50 DEBUG   : Not rebuilding cache, remaining size 4
+02:50 DEBUG   : Not rebuilding cache, remaining size 4
+02:50 DEBUG   : Not rebuilding cache, remaining size 3
+02:50 DEBUG   : Not rebuilding cache, remaining size 3
+02:50 DEBUG   : Not rebuilding cache, remaining size 3
+02:50 DEBUG   : Not rebuilding cache, remaining size 2
+02:50 DEBUG   : Not rebuilding cache, remaining size 2
+02:50 DEBUG   : Not rebuilding cache, remaining size 2
+02:50 DEBUG   : Not rebuilding cache, remaining size 1
+02:50 DEBUG   : Force rebuilding cache
+02:50 DEBUG   : it: 673, accept: 57, reject: 0, fail: 616, act: 72.00, nact: 9.35 
+02:51 DEBUG   : it: 2136, accept: 170, reject: 0, fail: 1966, act: 72.00, nact: 29.67 
+02:51 DEBUG   : it: 2868, accept: 248, reject: 0, fail: 2620, act: 72.00, nact: 39.83 
+02:51 DEBUG   : it: 3234, accept: 276, reject: 0, fail: 2958, act: 72.00, nact: 44.92 
+02:51 DEBUG   : it: 3417, accept: 286, reject: 0, fail: 3131, act: 72.00, nact: 47.46 
+02:51 DEBUG   : it: 3508, accept: 292, reject: 0, fail: 3216, act: 72.00, nact: 48.72 
+02:51 DEBUG   : it: 3554, accept: 293, reject: 0, fail: 3261, act: 72.00, nact: 49.36 
+02:51 DEBUG   : it: 3589, accept: 298, reject: 0, fail: 3291, act: 72.00, nact: 49.85 
+02:51 DEBUG   : act: 72.00, max failures: 72, thin: 144, iteration: 3600, n_found: 24
+02:51 DEBUG   : Finished building cache with length 25 after 3600 iterations with 789 likelihood calls and ACT=72.00
+02:51 DEBUG   : Not rebuilding cache, remaining size 25
+02:51 DEBUG   : Not rebuilding cache, remaining size 25
+02:51 DEBUG   : Not rebuilding cache, remaining size 24
+02:51 DEBUG   : Not rebuilding cache, remaining size 24
+02:51 DEBUG   : Not rebuilding cache, remaining size 24
+02:51 DEBUG   : Not rebuilding cache, remaining size 23
+02:51 DEBUG   : Not rebuilding cache, remaining size 23
+02:51 DEBUG   : Not rebuilding cache, remaining size 23
+02:51 DEBUG   : Not rebuilding cache, remaining size 22
+02:51 DEBUG   : Not rebuilding cache, remaining size 22
+02:51 DEBUG   : Not rebuilding cache, remaining size 22
+02:51 DEBUG   : Not rebuilding cache, remaining size 21
+02:51 DEBUG   : Not rebuilding cache, remaining size 21
+02:51 DEBUG   : Not rebuilding cache, remaining size 21
+02:51 DEBUG   : Not rebuilding cache, remaining size 20
+02:51 DEBUG   : Not rebuilding cache, remaining size 20
+02:51 DEBUG   : Not rebuilding cache, remaining size 20
+02:51 DEBUG   : Not rebuilding cache, remaining size 19
+02:51 DEBUG   : Not rebuilding cache, remaining size 19
+02:51 DEBUG   : Not rebuilding cache, remaining size 19
+02:51 DEBUG   : Not rebuilding cache, remaining size 18
+02:51 DEBUG   : Not rebuilding cache, remaining size 18
+02:51 DEBUG   : Not rebuilding cache, remaining size 18
+02:51 DEBUG   : Not rebuilding cache, remaining size 17
+02:51 DEBUG   : Not rebuilding cache, remaining size 17
+02:51 DEBUG   : Not rebuilding cache, remaining size 17
+02:51 DEBUG   : Not rebuilding cache, remaining size 16
+02:51 DEBUG   : Not rebuilding cache, remaining size 16
+02:51 DEBUG   : Not rebuilding cache, remaining size 16
+02:51 DEBUG   : Not rebuilding cache, remaining size 15
+02:51 DEBUG   : Not rebuilding cache, remaining size 15
+02:51 DEBUG   : Not rebuilding cache, remaining size 15
+02:51 DEBUG   : Not rebuilding cache, remaining size 14
+02:51 DEBUG   : Not rebuilding cache, remaining size 14
+02:51 DEBUG   : Not rebuilding cache, remaining size 14
+02:51 DEBUG   : Not rebuilding cache, remaining size 13
+02:51 DEBUG   : Not rebuilding cache, remaining size 13
+02:51 DEBUG   : Not rebuilding cache, remaining size 13
+02:51 DEBUG   : Not rebuilding cache, remaining size 12
+02:51 DEBUG   : Not rebuilding cache, remaining size 12
+02:51 DEBUG   : Not rebuilding cache, remaining size 12
+02:51 DEBUG   : Not rebuilding cache, remaining size 11
+02:51 DEBUG   : Not rebuilding cache, remaining size 11
+02:51 DEBUG   : Not rebuilding cache, remaining size 11
+02:51 DEBUG   : Not rebuilding cache, remaining size 10
+02:51 DEBUG   : Not rebuilding cache, remaining size 10
+02:51 DEBUG   : Not rebuilding cache, remaining size 10
+02:51 DEBUG   : Not rebuilding cache, remaining size 9
+02:51 DEBUG   : Not rebuilding cache, remaining size 9
+02:51 DEBUG   : Not rebuilding cache, remaining size 9
+02:51 DEBUG   : Not rebuilding cache, remaining size 8
+02:51 DEBUG   : Not rebuilding cache, remaining size 8
+02:51 DEBUG   : Not rebuilding cache, remaining size 8
+02:51 DEBUG   : Not rebuilding cache, remaining size 7
+02:51 DEBUG   : Not rebuilding cache, remaining size 7
+02:51 DEBUG   : Not rebuilding cache, remaining size 7
+02:51 DEBUG   : Not rebuilding cache, remaining size 6
+02:51 DEBUG   : Not rebuilding cache, remaining size 6
+02:51 DEBUG   : Not rebuilding cache, remaining size 6
+02:51 DEBUG   : Not rebuilding cache, remaining size 5
+02:51 DEBUG   : Not rebuilding cache, remaining size 5
+02:51 DEBUG   : Not rebuilding cache, remaining size 5
+02:51 DEBUG   : Not rebuilding cache, remaining size 4
+02:51 DEBUG   : Not rebuilding cache, remaining size 4
+02:51 DEBUG   : Not rebuilding cache, remaining size 4
+02:51 DEBUG   : Not rebuilding cache, remaining size 3
+02:51 DEBUG   : Not rebuilding cache, remaining size 3
+02:51 DEBUG   : Not rebuilding cache, remaining size 3
+02:51 DEBUG   : Not rebuilding cache, remaining size 2
+02:51 DEBUG   : Not rebuilding cache, remaining size 2
+02:51 DEBUG   : Not rebuilding cache, remaining size 2
+02:51 DEBUG   : Not rebuilding cache, remaining size 1
+02:51 DEBUG   : Force rebuilding cache
+02:51 DEBUG   : it: 577, accept: 57, reject: 0, fail: 520, act: 41.46, nact: 13.92 
+02:51 DEBUG   : it: 1325, accept: 113, reject: 0, fail: 1212, act: 57.76, nact: 22.94 
+02:51 DEBUG   : it: 2106, accept: 169, reject: 0, fail: 1937, act: 73.00, nact: 28.85 
+02:51 DEBUG   : it: 2878, accept: 248, reject: 0, fail: 2630, act: 84.00, nact: 34.26 
+02:51 DEBUG   : it: 3539, accept: 302, reject: 0, fail: 3237, act: 84.00, nact: 42.13 
+02:51 DEBUG   : it: 3869, accept: 308, reject: 0, fail: 3561, act: 179.00, nact: 21.61 
+02:51 DEBUG   : it: 6409, accept: 489, reject: 0, fail: 5920, act: 260.00, nact: 24.65 
+02:52 DEBUG   : it: 9704, accept: 749, reject: 0, fail: 8955, act: 260.00, nact: 37.32 
+02:52 DEBUG   : it: 11352, accept: 867, reject: 0, fail: 10485, act: 260.00, nact: 43.66 
+02:52 DEBUG   : it: 12176, accept: 923, reject: 0, fail: 11253, act: 260.00, nact: 46.83 
+02:52 DEBUG   : it: 12588, accept: 960, reject: 0, fail: 11628, act: 260.00, nact: 48.42 
+02:52 DEBUG   : it: 12794, accept: 973, reject: 0, fail: 11821, act: 260.00, nact: 49.21 
+02:52 DEBUG   : it: 12921, accept: 984, reject: 0, fail: 11937, act: 260.00, nact: 49.70 
+02:52 DEBUG   : act: 260.00, max failures: 260, thin: 520, iteration: 13000, n_found: 24
+02:52 DEBUG   : Finished building cache with length 25 after 13000 iterations with 2968 likelihood calls and ACT=260.00
+02:52 DEBUG   : Not rebuilding cache, remaining size 25
+02:52 DEBUG   : Not rebuilding cache, remaining size 25
+02:52 DEBUG   : Not rebuilding cache, remaining size 24
+02:52 DEBUG   : Not rebuilding cache, remaining size 24
+02:52 DEBUG   : Not rebuilding cache, remaining size 24
+02:52 DEBUG   : Not rebuilding cache, remaining size 23
+02:52 DEBUG   : Not rebuilding cache, remaining size 23
+02:52 DEBUG   : Not rebuilding cache, remaining size 23
+02:52 DEBUG   : Not rebuilding cache, remaining size 22
+02:52 DEBUG   : Not rebuilding cache, remaining size 22
+02:52 DEBUG   : Not rebuilding cache, remaining size 22
+02:52 DEBUG   : Not rebuilding cache, remaining size 21
+02:52 DEBUG   : Not rebuilding cache, remaining size 21
+02:52 DEBUG   : Not rebuilding cache, remaining size 21
+02:52 DEBUG   : Not rebuilding cache, remaining size 20
+02:52 DEBUG   : Not rebuilding cache, remaining size 20
+02:52 DEBUG   : Not rebuilding cache, remaining size 20
+02:52 DEBUG   : Not rebuilding cache, remaining size 19
+02:52 DEBUG   : Not rebuilding cache, remaining size 19
+02:52 DEBUG   : Not rebuilding cache, remaining size 19
+02:52 DEBUG   : Not rebuilding cache, remaining size 18
+02:52 DEBUG   : Not rebuilding cache, remaining size 18
+02:52 DEBUG   : Not rebuilding cache, remaining size 18
+02:52 DEBUG   : Not rebuilding cache, remaining size 17
+02:52 DEBUG   : Not rebuilding cache, remaining size 17
+02:52 DEBUG   : Not rebuilding cache, remaining size 17
+02:52 DEBUG   : Not rebuilding cache, remaining size 16
+02:52 DEBUG   : Not rebuilding cache, remaining size 16
+02:52 DEBUG   : Not rebuilding cache, remaining size 16
+02:52 DEBUG   : Not rebuilding cache, remaining size 15
+02:52 DEBUG   : Not rebuilding cache, remaining size 15
+02:52 DEBUG   : Not rebuilding cache, remaining size 15
+02:52 DEBUG   : Not rebuilding cache, remaining size 14
+02:52 DEBUG   : Not rebuilding cache, remaining size 14
+02:52 DEBUG   : Not rebuilding cache, remaining size 14
+02:52 DEBUG   : Not rebuilding cache, remaining size 13
+02:52 DEBUG   : Not rebuilding cache, remaining size 13
+02:52 DEBUG   : Not rebuilding cache, remaining size 13
+02:52 DEBUG   : Not rebuilding cache, remaining size 12
+02:52 DEBUG   : Not rebuilding cache, remaining size 12
+02:52 DEBUG   : Not rebuilding cache, remaining size 12
+02:52 DEBUG   : Not rebuilding cache, remaining size 11
+02:52 DEBUG   : Not rebuilding cache, remaining size 11
+02:52 DEBUG   : Not rebuilding cache, remaining size 11
+02:52 DEBUG   : Not rebuilding cache, remaining size 10
+02:52 DEBUG   : Not rebuilding cache, remaining size 10
+02:52 DEBUG   : Not rebuilding cache, remaining size 10
+02:52 DEBUG   : Not rebuilding cache, remaining size 9
+02:52 DEBUG   : Not rebuilding cache, remaining size 9
+02:52 DEBUG   : Not rebuilding cache, remaining size 9
+02:52 DEBUG   : Not rebuilding cache, remaining size 8
+02:52 DEBUG   : Not rebuilding cache, remaining size 8
+02:52 DEBUG   : Not rebuilding cache, remaining size 8
+02:52 DEBUG   : Not rebuilding cache, remaining size 7
+02:52 DEBUG   : Not rebuilding cache, remaining size 7
+02:52 DEBUG   : Not rebuilding cache, remaining size 7
+02:52 DEBUG   : Not rebuilding cache, remaining size 6
+02:52 DEBUG   : Not rebuilding cache, remaining size 6
+02:52 DEBUG   : Not rebuilding cache, remaining size 6
+02:52 DEBUG   : Not rebuilding cache, remaining size 5
+02:52 DEBUG   : Not rebuilding cache, remaining size 5
+02:52 DEBUG   : Not rebuilding cache, remaining size 5
+02:52 DEBUG   : Not rebuilding cache, remaining size 4
+02:52 DEBUG   : Not rebuilding cache, remaining size 4
+02:52 DEBUG   : Not rebuilding cache, remaining size 4
+02:52 DEBUG   : Not rebuilding cache, remaining size 3
+02:52 DEBUG   : Not rebuilding cache, remaining size 3
+02:52 DEBUG   : Not rebuilding cache, remaining size 3
+02:52 DEBUG   : Not rebuilding cache, remaining size 2
+02:52 DEBUG   : Not rebuilding cache, remaining size 2
+02:52 DEBUG   : Not rebuilding cache, remaining size 2
+02:52 DEBUG   : Not rebuilding cache, remaining size 1
+02:52 DEBUG   : Force rebuilding cache
+02:52 DEBUG   : it: 781, accept: 65, reject: 0, fail: 716, act: 102.00, nact: 7.66 
+02:53 DEBUG   : it: 2940, accept: 228, reject: 0, fail: 2712, act: 103.54, nact: 28.40 
+02:53 DEBUG   : it: 4058, accept: 306, reject: 0, fail: 3752, act: 127.62, nact: 31.80 
+02:53 DEBUG   : it: 5219, accept: 413, reject: 0, fail: 4806, act: 116.49, nact: 44.80 
+02:53 DEBUG   : it: 5521, accept: 431, reject: 0, fail: 5090, act: 107.93, nact: 51.16 
+02:53 DEBUG   : act: 107.93, max failures: 102, thin: 216, iteration: 5521, n_found: 25
+02:53 DEBUG   : Finished building cache with length 26 after 5521 iterations with 1254 likelihood calls and ACT=107.93
+02:53 DEBUG   : Not rebuilding cache, remaining size 26
+02:53 DEBUG   : Not rebuilding cache, remaining size 26
+02:53 DEBUG   : Not rebuilding cache, remaining size 25
+02:53 DEBUG   : Not rebuilding cache, remaining size 25
+02:53 DEBUG   : Not rebuilding cache, remaining size 25
+02:53 DEBUG   : Not rebuilding cache, remaining size 24
+02:53 DEBUG   : Not rebuilding cache, remaining size 24
+02:53 DEBUG   : Not rebuilding cache, remaining size 24
+02:53 DEBUG   : Not rebuilding cache, remaining size 23
+02:53 DEBUG   : Not rebuilding cache, remaining size 23
+02:53 DEBUG   : Not rebuilding cache, remaining size 23
+02:53 DEBUG   : Not rebuilding cache, remaining size 22
+02:53 DEBUG   : Not rebuilding cache, remaining size 22
+02:53 DEBUG   : Not rebuilding cache, remaining size 22
+02:53 DEBUG   : Not rebuilding cache, remaining size 21
+02:53 DEBUG   : Not rebuilding cache, remaining size 21
+02:53 DEBUG   : Not rebuilding cache, remaining size 21
+02:53 DEBUG   : Not rebuilding cache, remaining size 20
+02:53 DEBUG   : Not rebuilding cache, remaining size 20
+02:53 DEBUG   : Not rebuilding cache, remaining size 20
+02:53 DEBUG   : Not rebuilding cache, remaining size 19
+02:53 DEBUG   : Not rebuilding cache, remaining size 19
+02:53 DEBUG   : Not rebuilding cache, remaining size 19
+02:53 DEBUG   : Not rebuilding cache, remaining size 18
+02:53 DEBUG   : Not rebuilding cache, remaining size 18
+02:53 DEBUG   : Not rebuilding cache, remaining size 18
+02:53 DEBUG   : Not rebuilding cache, remaining size 17
+02:53 DEBUG   : Not rebuilding cache, remaining size 17
+02:53 DEBUG   : Not rebuilding cache, remaining size 17
+02:53 DEBUG   : Not rebuilding cache, remaining size 16
+02:53 DEBUG   : Not rebuilding cache, remaining size 16
+02:53 DEBUG   : Not rebuilding cache, remaining size 16
+02:53 DEBUG   : Not rebuilding cache, remaining size 15
+02:53 DEBUG   : Not rebuilding cache, remaining size 15
+02:53 DEBUG   : Not rebuilding cache, remaining size 15
+02:53 DEBUG   : Not rebuilding cache, remaining size 14
+02:53 DEBUG   : Not rebuilding cache, remaining size 14
+02:53 DEBUG   : Not rebuilding cache, remaining size 14
+02:53 DEBUG   : Not rebuilding cache, remaining size 13
+02:53 DEBUG   : Not rebuilding cache, remaining size 13
+02:53 DEBUG   : Not rebuilding cache, remaining size 13
+02:53 DEBUG   : Not rebuilding cache, remaining size 12
+02:53 DEBUG   : Not rebuilding cache, remaining size 12
+02:53 DEBUG   : Not rebuilding cache, remaining size 12
+02:53 DEBUG   : Not rebuilding cache, remaining size 11
+02:53 DEBUG   : Not rebuilding cache, remaining size 11
+02:53 DEBUG   : Not rebuilding cache, remaining size 11
+02:53 DEBUG   : Not rebuilding cache, remaining size 10
+02:53 DEBUG   : Not rebuilding cache, remaining size 10
+02:53 DEBUG   : Not rebuilding cache, remaining size 10
+02:53 DEBUG   : Not rebuilding cache, remaining size 9
+02:53 DEBUG   : Not rebuilding cache, remaining size 9
+02:53 DEBUG   : Not rebuilding cache, remaining size 9
+02:53 DEBUG   : Not rebuilding cache, remaining size 8
+02:53 DEBUG   : Not rebuilding cache, remaining size 8
+02:53 DEBUG   : Not rebuilding cache, remaining size 8
+02:53 DEBUG   : Not rebuilding cache, remaining size 7
+02:53 DEBUG   : Not rebuilding cache, remaining size 7
+02:53 DEBUG   : Not rebuilding cache, remaining size 7
+02:53 DEBUG   : Not rebuilding cache, remaining size 6
+02:53 DEBUG   : Not rebuilding cache, remaining size 6
+02:53 DEBUG   : Not rebuilding cache, remaining size 6
+02:53 DEBUG   : Not rebuilding cache, remaining size 5
+02:53 DEBUG   : Not rebuilding cache, remaining size 5
+02:53 DEBUG   : Not rebuilding cache, remaining size 5
+02:53 DEBUG   : Not rebuilding cache, remaining size 4
+02:53 DEBUG   : Not rebuilding cache, remaining size 4
+02:53 DEBUG   : Not rebuilding cache, remaining size 4
+02:53 DEBUG   : Not rebuilding cache, remaining size 3
+02:53 DEBUG   : Not rebuilding cache, remaining size 3
+02:53 DEBUG   : Not rebuilding cache, remaining size 3
+02:53 DEBUG   : Not rebuilding cache, remaining size 2
+02:53 DEBUG   : Not rebuilding cache, remaining size 2
+02:53 DEBUG   : Not rebuilding cache, remaining size 2
+02:53 DEBUG   : Not rebuilding cache, remaining size 1
+02:53 DEBUG   : Not rebuilding cache, remaining size 1
+02:53 DEBUG   : it: 865, accept: 53, reject: 0, fail: 812, act: 63.00, nact: 13.73 
+02:53 DEBUG   : it: 2007, accept: 150, reject: 0, fail: 1857, act: 63.00, nact: 31.86 
+02:53 DEBUG   : it: 2578, accept: 198, reject: 0, fail: 2380, act: 74.00, nact: 34.84 
+02:53 DEBUG   : it: 3139, accept: 248, reject: 0, fail: 2891, act: 74.00, nact: 42.42 
+02:54 DEBUG   : it: 3419, accept: 272, reject: 0, fail: 3147, act: 74.00, nact: 46.20 
+02:54 DEBUG   : it: 3559, accept: 289, reject: 0, fail: 3270, act: 74.00, nact: 48.09 
+02:54 DEBUG   : it: 3629, accept: 297, reject: 0, fail: 3332, act: 74.00, nact: 49.04 
+02:54 DEBUG   : it: 3665, accept: 301, reject: 0, fail: 3364, act: 74.00, nact: 49.53 
+02:54 DEBUG   : act: 74.00, max failures: 74, thin: 148, iteration: 3700, n_found: 24
+02:54 DEBUG   : Finished building cache with length 24 after 3700 iterations with 805 likelihood calls and ACT=74.00
+02:54 DEBUG   : Not rebuilding cache, remaining size 24
+02:54 DEBUG   : Not rebuilding cache, remaining size 24
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 3
+02:54 DEBUG   : Not rebuilding cache, remaining size 3
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 1
+02:54 DEBUG   : Force rebuilding cache
+02:54 DEBUG   : it: 593, accept: 53, reject: 0, fail: 540, act: 50.00, nact: 11.86 
+02:54 DEBUG   : it: 1546, accept: 122, reject: 0, fail: 1424, act: 56.01, nact: 27.60 
+02:54 DEBUG   : it: 2173, accept: 175, reject: 0, fail: 1998, act: 62.99, nact: 34.50 
+02:54 DEBUG   : it: 2661, accept: 233, reject: 0, fail: 2428, act: 60.22, nact: 44.19 
+02:54 DEBUG   : it: 2836, accept: 247, reject: 0, fail: 2589, act: 57.56, nact: 49.27 
+02:54 DEBUG   : it: 2864, accept: 249, reject: 0, fail: 2615, act: 57.69, nact: 49.64 
+02:54 DEBUG   : act: 57.65, max failures: 57, thin: 116, iteration: 2885, n_found: 24
+02:54 DEBUG   : Finished building cache with length 25 after 2885 iterations with 658 likelihood calls and ACT=57.65
+02:54 DEBUG   : Not rebuilding cache, remaining size 25
+02:54 DEBUG   : Not rebuilding cache, remaining size 25
+02:54 DEBUG   : Not rebuilding cache, remaining size 24
+02:54 DEBUG   : Not rebuilding cache, remaining size 24
+02:54 DEBUG   : Not rebuilding cache, remaining size 24
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 3
+02:54 DEBUG   : Not rebuilding cache, remaining size 3
+02:54 DEBUG   : Not rebuilding cache, remaining size 3
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 1
+02:54 DEBUG   : Force rebuilding cache
+02:54 DEBUG   : it: 813, accept: 53, reject: 0, fail: 760, act: 78.00, nact: 10.42 
+02:54 DEBUG   : it: 2356, accept: 187, reject: 0, fail: 2169, act: 78.00, nact: 30.21 
+02:54 DEBUG   : it: 3128, accept: 236, reject: 0, fail: 2892, act: 81.36, nact: 38.45 
+02:54 DEBUG   : it: 3597, accept: 271, reject: 0, fail: 3326, act: 88.30, nact: 40.73 
+02:54 DEBUG   : it: 4006, accept: 294, reject: 0, fail: 3712, act: 86.92, nact: 46.09 
+02:54 DEBUG   : it: 4175, accept: 313, reject: 0, fail: 3862, act: 88.46, nact: 47.20 
+02:54 DEBUG   : it: 4299, accept: 320, reject: 0, fail: 3979, act: 84.75, nact: 50.73 
+02:54 DEBUG   : act: 84.75, max failures: 79, thin: 170, iteration: 4299, n_found: 25
+02:54 DEBUG   : Finished building cache with length 26 after 4299 iterations with 1066 likelihood calls and ACT=84.75
+02:54 DEBUG   : Not rebuilding cache, remaining size 26
+02:54 DEBUG   : Not rebuilding cache, remaining size 26
+02:54 DEBUG   : Not rebuilding cache, remaining size 25
+02:54 DEBUG   : Not rebuilding cache, remaining size 25
+02:54 DEBUG   : Not rebuilding cache, remaining size 25
+02:54 DEBUG   : Not rebuilding cache, remaining size 24
+02:54 DEBUG   : Not rebuilding cache, remaining size 24
+02:54 DEBUG   : Not rebuilding cache, remaining size 24
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 23
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 22
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 21
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 20
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 19
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 18
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 17
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 16
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 15
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 14
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 13
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 12
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 11
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 10
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 9
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 8
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 7
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 6
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 5
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 4
+02:54 DEBUG   : Not rebuilding cache, remaining size 3
+02:54 DEBUG   : Not rebuilding cache, remaining size 3
+02:54 DEBUG   : Not rebuilding cache, remaining size 3
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 2
+02:54 DEBUG   : Not rebuilding cache, remaining size 1
+02:54 DEBUG   : Force rebuilding cache
+02:54 DEBUG   : it: 596, accept: 54, reject: 0, fail: 542, act: 59.00, nact: 10.10 
+02:55 DEBUG   : it: 1773, accept: 128, reject: 0, fail: 1645, act: 81.00, nact: 21.89 
+02:55 DEBUG   : it: 2911, accept: 222, reject: 0, fail: 2689, act: 81.00, nact: 35.94 
+02:55 DEBUG   : it: 3480, accept: 277, reject: 0, fail: 3203, act: 81.00, nact: 42.96 
+02:55 DEBUG   : it: 3765, accept: 293, reject: 0, fail: 3472, act: 81.00, nact: 46.48 
+02:55 DEBUG   : it: 3907, accept: 310, reject: 0, fail: 3597, act: 81.00, nact: 48.23 
+02:55 DEBUG   : it: 3978, accept: 313, reject: 0, fail: 3665, act: 81.00, nact: 49.11 
+02:55 DEBUG   : it: 4017, accept: 315, reject: 0, fail: 3702, act: 81.00, nact: 49.59 
+02:55 DEBUG   : act: 81.00, max failures: 81, thin: 162, iteration: 4050, n_found: 24
+02:55 DEBUG   : Finished building cache with length 25 after 4050 iterations with 919 likelihood calls and ACT=81.00
+02:55 DEBUG   : Not rebuilding cache, remaining size 25
+02:55 DEBUG   : Not rebuilding cache, remaining size 25
+02:55 DEBUG   : Not rebuilding cache, remaining size 24
+02:55 DEBUG   : Not rebuilding cache, remaining size 24
+02:55 DEBUG   : Not rebuilding cache, remaining size 23
+02:55 DEBUG   : Not rebuilding cache, remaining size 23
+02:55 DEBUG   : Not rebuilding cache, remaining size 23
+02:55 DEBUG   : Not rebuilding cache, remaining size 22
+02:55 DEBUG   : Not rebuilding cache, remaining size 22
+02:55 DEBUG   : Not rebuilding cache, remaining size 22
+02:55 DEBUG   : Not rebuilding cache, remaining size 21
+02:55 DEBUG   : Not rebuilding cache, remaining size 21
+02:55 DEBUG   : Not rebuilding cache, remaining size 21
+02:55 DEBUG   : Not rebuilding cache, remaining size 20
+02:55 DEBUG   : Not rebuilding cache, remaining size 20
+02:55 DEBUG   : Not rebuilding cache, remaining size 20
+02:55 DEBUG   : Not rebuilding cache, remaining size 19
+02:55 DEBUG   : Not rebuilding cache, remaining size 19
+02:55 DEBUG   : Not rebuilding cache, remaining size 19
+02:55 DEBUG   : Not rebuilding cache, remaining size 18
+02:55 DEBUG   : Not rebuilding cache, remaining size 18
+02:55 DEBUG   : Not rebuilding cache, remaining size 18
+02:55 DEBUG   : Not rebuilding cache, remaining size 17
+02:55 DEBUG   : Not rebuilding cache, remaining size 17
+02:55 DEBUG   : Not rebuilding cache, remaining size 17
+02:55 DEBUG   : Not rebuilding cache, remaining size 16
+02:55 DEBUG   : Not rebuilding cache, remaining size 16
+02:55 DEBUG   : Not rebuilding cache, remaining size 16
+02:55 DEBUG   : Not rebuilding cache, remaining size 15
+02:55 DEBUG   : Not rebuilding cache, remaining size 15
+02:55 DEBUG   : Not rebuilding cache, remaining size 15
+02:55 DEBUG   : Not rebuilding cache, remaining size 14
+02:55 DEBUG   : Not rebuilding cache, remaining size 14
+02:55 DEBUG   : Not rebuilding cache, remaining size 14
+02:55 DEBUG   : Not rebuilding cache, remaining size 13
+02:55 DEBUG   : Not rebuilding cache, remaining size 13
+02:55 DEBUG   : Not rebuilding cache, remaining size 13
+02:55 DEBUG   : Not rebuilding cache, remaining size 12
+02:55 DEBUG   : Not rebuilding cache, remaining size 12
+02:55 DEBUG   : Not rebuilding cache, remaining size 12
+02:55 DEBUG   : Not rebuilding cache, remaining size 11
+02:55 DEBUG   : Not rebuilding cache, remaining size 11
+02:55 DEBUG   : Not rebuilding cache, remaining size 11
+02:55 DEBUG   : Not rebuilding cache, remaining size 10
+02:55 DEBUG   : Not rebuilding cache, remaining size 10
+02:55 DEBUG   : Not rebuilding cache, remaining size 10
+02:55 DEBUG   : Not rebuilding cache, remaining size 9
+02:55 DEBUG   : Not rebuilding cache, remaining size 9
+02:55 DEBUG   : Not rebuilding cache, remaining size 9
+02:55 DEBUG   : Not rebuilding cache, remaining size 8
+02:55 DEBUG   : Not rebuilding cache, remaining size 8
+02:55 DEBUG   : Not rebuilding cache, remaining size 8
+02:55 DEBUG   : Not rebuilding cache, remaining size 7
+02:55 DEBUG   : Not rebuilding cache, remaining size 7
+02:55 DEBUG   : Not rebuilding cache, remaining size 7
+02:55 DEBUG   : Not rebuilding cache, remaining size 6
+02:55 DEBUG   : Not rebuilding cache, remaining size 6
+02:55 DEBUG   : Not rebuilding cache, remaining size 6
+02:55 DEBUG   : Not rebuilding cache, remaining size 5
+02:55 DEBUG   : Not rebuilding cache, remaining size 5
+02:55 DEBUG   : Not rebuilding cache, remaining size 5
+02:55 DEBUG   : Not rebuilding cache, remaining size 4
+02:55 DEBUG   : Not rebuilding cache, remaining size 4
+02:55 DEBUG   : Not rebuilding cache, remaining size 4
+02:55 DEBUG   : Not rebuilding cache, remaining size 3
+02:55 DEBUG   : Not rebuilding cache, remaining size 3
+02:55 DEBUG   : Not rebuilding cache, remaining size 3
+02:55 DEBUG   : Not rebuilding cache, remaining size 2
+02:55 DEBUG   : Not rebuilding cache, remaining size 2
+02:55 DEBUG   : Not rebuilding cache, remaining size 2
+02:55 DEBUG   : Not rebuilding cache, remaining size 1
+02:55 DEBUG   : Force rebuilding cache
+02:55 DEBUG   : it: 649, accept: 55, reject: 0, fail: 594, act: 72.00, nact: 9.01 
+02:55 DEBUG   : it: 2124, accept: 181, reject: 0, fail: 1943, act: 82.00, nact: 25.90 
+02:55 DEBUG   : it: 3112, accept: 268, reject: 0, fail: 2844, act: 88.56, nact: 35.14 
+02:55 DEBUG   : it: 3769, accept: 320, reject: 0, fail: 3449, act: 91.31, nact: 41.28 
+02:55 DEBUG   : it: 4167, accept: 355, reject: 0, fail: 3812, act: 95.79, nact: 43.50 
+02:55 DEBUG   : it: 4478, accept: 378, reject: 0, fail: 4100, act: 95.46, nact: 46.91 
+02:55 DEBUG   : it: 4625, accept: 383, reject: 0, fail: 4242, act: 89.29, nact: 51.80 
+02:55 DEBUG   : act: 89.29, max failures: 82, thin: 180, iteration: 4625, n_found: 25
+02:55 DEBUG   : Finished building cache with length 26 after 4625 iterations with 1142 likelihood calls and ACT=89.29
+02:55 DEBUG   : Not rebuilding cache, remaining size 26
+02:55 DEBUG   : Not rebuilding cache, remaining size 26
+02:55 DEBUG   : Not rebuilding cache, remaining size 25
+02:55 DEBUG   : Not rebuilding cache, remaining size 25
+02:55 DEBUG   : Not rebuilding cache, remaining size 25
+02:55 DEBUG   : Not rebuilding cache, remaining size 24
+02:55 DEBUG   : Not rebuilding cache, remaining size 24
+02:55 DEBUG   : Not rebuilding cache, remaining size 24
+02:55 DEBUG   : Not rebuilding cache, remaining size 23
+02:55 DEBUG   : Not rebuilding cache, remaining size 23
+02:55 DEBUG   : Not rebuilding cache, remaining size 23
+02:55 DEBUG   : Not rebuilding cache, remaining size 22
+02:55 DEBUG   : Not rebuilding cache, remaining size 22
+02:55 DEBUG   : Not rebuilding cache, remaining size 22
+02:55 DEBUG   : Not rebuilding cache, remaining size 21
+02:55 DEBUG   : Not rebuilding cache, remaining size 21
+02:55 DEBUG   : Not rebuilding cache, remaining size 21
+02:55 DEBUG   : Not rebuilding cache, remaining size 20
+02:55 DEBUG   : Not rebuilding cache, remaining size 20
+02:55 DEBUG   : Not rebuilding cache, remaining size 20
+02:55 DEBUG   : Not rebuilding cache, remaining size 19
+02:55 DEBUG   : Not rebuilding cache, remaining size 19
+02:55 DEBUG   : Not rebuilding cache, remaining size 19
+02:55 DEBUG   : Not rebuilding cache, remaining size 18
+02:55 DEBUG   : Not rebuilding cache, remaining size 18
+02:55 DEBUG   : Not rebuilding cache, remaining size 18
+02:55 DEBUG   : Not rebuilding cache, remaining size 17
+02:55 DEBUG   : Not rebuilding cache, remaining size 17
+02:55 DEBUG   : Not rebuilding cache, remaining size 17
+02:55 DEBUG   : Not rebuilding cache, remaining size 16
+02:55 DEBUG   : Not rebuilding cache, remaining size 16
+02:55 DEBUG   : Not rebuilding cache, remaining size 16
+02:55 DEBUG   : Not rebuilding cache, remaining size 15
+02:55 DEBUG   : Not rebuilding cache, remaining size 15
+02:55 DEBUG   : Not rebuilding cache, remaining size 15
+02:55 DEBUG   : Not rebuilding cache, remaining size 14
+02:55 DEBUG   : Not rebuilding cache, remaining size 14
+02:55 DEBUG   : Not rebuilding cache, remaining size 14
+02:55 DEBUG   : Not rebuilding cache, remaining size 13
+02:55 DEBUG   : Not rebuilding cache, remaining size 13
+02:55 DEBUG   : Not rebuilding cache, remaining size 13
+02:55 DEBUG   : Not rebuilding cache, remaining size 12
+02:55 DEBUG   : Not rebuilding cache, remaining size 12
+02:55 DEBUG   : Not rebuilding cache, remaining size 12
+02:55 DEBUG   : Not rebuilding cache, remaining size 11
+02:55 DEBUG   : Not rebuilding cache, remaining size 11
+02:55 DEBUG   : Not rebuilding cache, remaining size 11
+02:55 DEBUG   : Not rebuilding cache, remaining size 10
+02:55 DEBUG   : Not rebuilding cache, remaining size 10
+02:55 DEBUG   : Not rebuilding cache, remaining size 10
+02:55 DEBUG   : Not rebuilding cache, remaining size 9
+02:55 DEBUG   : Not rebuilding cache, remaining size 9
+02:55 DEBUG   : Not rebuilding cache, remaining size 9
+02:55 DEBUG   : Not rebuilding cache, remaining size 8
+02:55 DEBUG   : Not rebuilding cache, remaining size 8
+02:55 DEBUG   : Not rebuilding cache, remaining size 8
+02:55 DEBUG   : Not rebuilding cache, remaining size 7
+02:55 DEBUG   : Not rebuilding cache, remaining size 7
+02:55 DEBUG   : Not rebuilding cache, remaining size 7
+02:55 DEBUG   : Not rebuilding cache, remaining size 6
+02:55 DEBUG   : Not rebuilding cache, remaining size 6
+02:55 DEBUG   : Not rebuilding cache, remaining size 6
+02:55 DEBUG   : Not rebuilding cache, remaining size 5
+02:55 DEBUG   : Not rebuilding cache, remaining size 5
+02:55 DEBUG   : Not rebuilding cache, remaining size 5
+02:55 DEBUG   : Not rebuilding cache, remaining size 4
+02:55 DEBUG   : Not rebuilding cache, remaining size 4
+02:55 DEBUG   : Not rebuilding cache, remaining size 4
+02:55 DEBUG   : Not rebuilding cache, remaining size 3
+02:55 DEBUG   : Not rebuilding cache, remaining size 3
+02:55 DEBUG   : Not rebuilding cache, remaining size 3
+02:55 DEBUG   : Not rebuilding cache, remaining size 2
+02:55 DEBUG   : Not rebuilding cache, remaining size 2
+02:55 DEBUG   : Not rebuilding cache, remaining size 2
+02:55 DEBUG   : Not rebuilding cache, remaining size 1
+02:55 DEBUG   : Force rebuilding cache
+02:55 DEBUG   : it: 631, accept: 51, reject: 0, fail: 580, act: 51.00, nact: 12.37 
+02:56 DEBUG   : it: 1590, accept: 112, reject: 0, fail: 1478, act: 167.00, nact: 9.52 
+02:56 INFO    : Run interrupted by signal 2: checkpoint and exit on 130
+02:56 INFO    : Written checkpoint file outdir/fast_tutorial_resume.pickle
